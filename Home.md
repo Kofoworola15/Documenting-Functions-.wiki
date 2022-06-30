@@ -21,11 +21,11 @@ Gets whether the user has paid for premium mode.
 Sets the time to wait for a response before timing out. The parameter value is in milliseconds.
  
 ## newEvent(calendarId)
-CreatesaneweventforthespecifiedcalendarwiththeIDpassedinastheparameter. CalendarIDisa number. Returns the ID for the new event, which will be a number.
+Creates a new event for the specified calendar with the ID passed in as the parameter. calendarId is a number. Returns the ID for the new event, which will be a number.
 ## getDirections(latitude, longitude, directionsCallback)
 Latitude and longitude are numbers (degrees) for the destination location. directionsCallback is a function that is called when the directions come back from the serve r. It has a string parameter called directions which contains the directions on how to get from the current location to the destination location.
 (Hint: use bold to refer to any function and variable names.)
- ## createTransaction(amount)
+## createTransaction(amount)
 Creates a new transaction, where the amount parameter is a number in the default currency. Returns the new transaction ID, which is a String. Other functions that developers might be interested in are getTransaction and deleteTransactio
 
 # Answers 
