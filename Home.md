@@ -43,7 +43,7 @@ true if the user has paid for premium mode; otherwise, false.
 ## setTimeout(timeout)
 Sets the time to wait for a response before timing out.
 Parameters:
-• timeout
+timeout
 Type: Number
 Time to wait for a response before timing out, in milliseconds
 
@@ -56,3 +56,16 @@ The ID of the calendar
 Returns:
 Type: Number
 The ID of the new event
+
+## getDirections(latitude, longitude, directionsCallback)
+Returns the directions from the current location to the destination location.
+## Parameters:
+### latitude
+Type: Number
+Latitude of the destination, in degrees
+### longitude Type: Number
+Longitude of the destination, in degrees
+### directionsCallback 
+Type: function
+
+Called when the directions are returned from the server. Contains a String parameter named directions, which has the directions on how to get from the current location to
